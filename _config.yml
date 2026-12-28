@@ -7,9 +7,9 @@
 
 # Site Settings
 title                    : "Hanming Li"
-description              : "Hanming Li is the Master student whose major is materials science."
+description              : "Hanming Li is the Master student whose major is materials physics and chemistry."
 repository               : "LHM2003.github.io"
-google_scholar_stats_use_cdn : true
+google_scholar_stats_use_cdn : false
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
