@@ -31,7 +31,7 @@ redirect_from:
 - *2025.07*: **Graduation from NWPU and QMUL**.
 - *2025.09*: Begin study at PKUSZ. 
 - *2026.06*: **Reusability report: Exploring the utility and extensibility of an integrated modelling framework for liquid electrolyte design** was accepted by **Nature Machine Intelligence** as other autor.
-- *2026.11*: **AI-DrivenCross-ScaleSimulationofLithiumBatteries** was accepted by **ACS Nano**, as **co-first** author.
+- *2026.11*: **AI-Driven Cross-Scale Simulation of Lithium Batteries** was accepted by **ACS Nano**, as **co-first** author.
 
 # 📝 Publications 
 [1] **Nat Mach Intell 8, 1251–1260 (2026)**, https://doi.org/10.1038/s42256-026-01277-x.
