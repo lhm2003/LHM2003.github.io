@@ -35,7 +35,9 @@ redirect_from:
 
 # 📝 Publications 
 [1] **Nat Mach Intell 8, 1251–1260 (2026)**, https://doi.org/10.1038/s42256-026-01277-x.
+
 [2] **ACS Nano 20, 32828−32876 (2026)**, https://doi.org/10.1021/acsnano.6c15838.
+
 [3] **Under Review**.
 
 
