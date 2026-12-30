@@ -55,3 +55,16 @@ redirect_from:
 
 # 💻 Internships
 - 2026.7-2026.8 Science and Technology Comittment, *Huairou District*, Beijing.
+
+<div class="gallery-container">
+  <div class="gallery-grid">
+    {% for item in site.data.gallery %}
+      <figure class="gallery-item">
+        <img src="{{ item.image | relative_url }}" alt="{{ item.alt }}" loading="lazy">
+        {% if item.caption %}
+          <figcaption>{{ item.caption }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endfor %}
+  </div>
+</div>
