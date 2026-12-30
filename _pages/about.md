@@ -57,6 +57,39 @@ redirect_from:
 - 2026.7-2026.8 Science and Technology Comittment, *Huairou District*, Beijing.
 
 # 🔥 Trip Trajectory Gallery
+<style>
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);   /* 关键：一行固定 4 张 */
+  gap: 12px;
+  margin: 1.5rem 0;
+}
+.gallery-item {
+  margin: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background: #fff;
+}
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: 160px;          /* 缩略图统一高度，可按需调整 */
+  object-fit: cover;      /* 裁剪填充，不变形 */
+}
+.gallery-item figcaption {
+  padding: 6px 8px;
+  font-size: 0.8rem;
+  color: #555;
+  text-align: center;
+  background: #f8f8f8;
+}
+/* 窄屏时自动降为 2 列，避免手机上一行挤 4 张 */
+@media (max-width: 768px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+
 <div class="gallery-container">
   <div class="gallery-grid">
     {% for item in site.data.gallery %}
