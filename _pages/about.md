@@ -56,7 +56,7 @@ redirect_from:
 # 💻 Internships
 - 2026.7-2026.8 Science and Technology Comittment, *Huairou District*, Beijing.
 
-# 🔥 Trip Trajectory Gallery
+# 🔥 Trip Trajectory Gallery 2026
 <style>
 .gallery-grid {
   display: grid;
