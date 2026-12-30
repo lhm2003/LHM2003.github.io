@@ -81,8 +81,23 @@ redirect_from:
   padding: 6px 8px;
   font-size: 0.8rem;
   color: #555;
-  text-align: center;
   background: #f8f8f8;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-height: 2.6em;   /* 让有标签和没标签的 caption 高度一致，视觉更齐 */
+  justify-content: center;
+}
+.gallery-tag {
+  display: inline-block;
+  background: #eef2f7;
+  color: #4a5568;
+  font-size: 0.68rem;
+  padding: 1px 5px;
+  border-radius: 4px;
+  margin-right: 0;     /* 原来给的是 4px，改成 0，因为现在是上下排 */
 }
 /* 窄屏时自动降为 2 列，避免手机上一行挤 4 张 */
 @media (max-width: 768px) {
