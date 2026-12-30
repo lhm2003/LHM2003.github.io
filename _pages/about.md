@@ -22,7 +22,7 @@ redirect_from:
 
 - Current research mainly includes **AI for Lithium Battery Design and Optimization**.
 
-- Familiar with **machine learning potential (MLP)** and common computer program language such as **Python, MATLAB, R and Pytorch**.
+- Familiar with **machine learning potential (MLP)** and common computer program language and tools such as **Python, MATLAB, R and Pytorch**.
 
 
 
